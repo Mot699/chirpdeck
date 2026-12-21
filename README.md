@@ -72,6 +72,10 @@ npm install ./chirpdeck-game-audio-1.0.1.tgz
 
 ## Play Bento Ferry
 
+[**Pack today’s lunch in four drops**](https://chirpdeck.pages.dev/bento-ferry/?ref=readme). Fit all four pieces without rotating them. Undo frees up space, but the drop still counts. Retry for a perfect four. The puzzle changes at midnight UTC on a 31-day cycle.
+
+Play free in your browser without signing in. The daily puzzle has no ads and counts game actions anonymously. It was made with AI assistance.
+
 **Box 8 of 12. Which lunch box still has room for the salmon, A or B?** Each box has six empty squares. You can't rotate the piece.
 
 ![In A, the kiwi sits high and leaves two rows of three. In B, it sits low and leaves one square, then three, then two. The salmon spans three rows.](bento-kiwi.png)
@@ -85,7 +89,7 @@ npm install ./chirpdeck-game-audio-1.0.1.tgz
 
 [**Play all 12 puzzles free on Playgama**](https://playgama.com/game/5xm2h7ce7evvnx) · [Get the offline edition](https://github.com/Mot699/chirpdeck/releases/tag/bento-ferry-v1.0.0)
 
-Click a piece, then click the board to place it. Dragging works too. The online game may show ads. Made by Chirpdeck with AI assistance.
+Click a piece, then click the board to place it. Dragging works too. The Playgama edition may show ads. Made by Chirpdeck with AI assistance.
 
 ## Play Orchard Drift
 
