@@ -72,7 +72,7 @@ npm install ./chirpdeck-game-audio-1.0.1.tgz
 
 ## Play Bento Ferry
 
-[**Pack today’s lunch in four drops**](https://chirpdeck.pages.dev/bento-ferry/?ref=readme). Fit all four pieces without rotating them. Undo frees up space, but the drop still counts. Retry for a perfect four. The puzzle changes at midnight UTC on a 31-day cycle.
+[**Pack today’s lunch in four drops**](https://chirpdeck.pages.dev/bento-ferry/?ref=readme). Fit all four pieces without rotating them. Undo frees up space, but the drop still counts. Retry for a perfect four. A new puzzle opens at midnight UTC. There are 1,461 distinct boxes through December 20, 2030.
 
 Play free in your browser without signing in. The daily puzzle has no ads and counts game actions anonymously. It was made with AI assistance.
 
