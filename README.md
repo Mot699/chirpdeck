@@ -2,7 +2,7 @@
 
 # Chirpdeck · Game Jam Kit
 
-[Play in your browser](https://chirpdeck.pages.dev/?ref=github) · [Download the kit](https://github.com/Mot699/chirpdeck/releases/latest) · [Browse the WAVs](sfx/)
+[Play in your browser](https://chirpdeck.pages.dev/?ref=github) · [Download the kit](https://github.com/Mot699/chirpdeck/releases/latest) · [Browse the WAVs](sfx/) · [Try six free games](#pick-your-next-move)
 
 Give a small game a consistent set of sounds without installing a synthesizer. Drop the WAVs into your asset folder or open **Chirpdeck.html** from the extracted ZIP to make changes offline. The editor runs locally and makes no network requests.
 
@@ -69,6 +69,20 @@ Use one 4.5 kB module to play the free cues without downloading WAV files. Call 
 ```sh
 npm install ./chirpdeck-game-audio-1.0.1.tgz
 ```
+
+## Pick your next move
+
+**Can you finish lunch before you hit the slopes?** Start with [Bento Ferry](https://playgama.com/game/5xm2h7ce7evvnx). Pick the salmon, then tap the box. Can you leave a corner for the maki without using a hint? [Try the eighth box right here](#play-bento-ferry).
+
+| Pick a challenge | Your first move |
+| --- | --- |
+| [Puffin Slalom](https://playgama.com/game/5ptbztqp6nlpyw) · Score a perfect 650 in four gates | Aim for the center of the first gate, then drift left. |
+| [Lilybound](https://playgama.com/game/7qrlodkwwhnt7k) · Leave one frog on the gold flower | Jump over a neighbor into an empty pad. The middle frog swims away. |
+| [Lanternwake](https://playgama.com/game/merie6dsfjzan5) · Light the first star in one turn | Follow the beam and tap a mirror to redirect it toward the lighthouse. |
+| [Gullwing Dispatch](https://playgama.com/game/qe2dujjwa4m2ye) · Land parcel five on a moving boat | Release early. Your parcel keeps flying forward as it falls. |
+| [Brine Bell](https://playgama.com/game/g7go42zdjgwbfm) · Clear three reefs in three dives | Aim for three points on your first dive. Release in the gold zone. |
+
+Free to play on Playgama. These games may show ads. We made them with AI assistance.
 
 ## Play Bento Ferry
 
